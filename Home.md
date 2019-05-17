@@ -1,1 +1,1 @@
-Welcome to the cloud wiki!
+Use the sidebar to navigate pages.
