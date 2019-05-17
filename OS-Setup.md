@@ -1,4 +1,3 @@
-# OS Setup
 t3.nano with Ubuntu 18.04
 ```
 sudo bash
@@ -21,7 +20,7 @@ EOT
 reboot
 ```
 
-# Add swap
+## Add swap
 ```
 dd if=/dev/zero of=/swap bs=1M count=1024
 mkswap /swap
@@ -34,7 +33,7 @@ vi /etc/fstab
 ---------------------------------------------------
 ```
 
-# Stop journald from storing logs in memory
+## Stop journald from storing logs in memory
 ```
 vi /etc/systemd/journald.conf
 ---------------------------------------------------
@@ -43,7 +42,7 @@ Storage=none
 service systemd-journald restart
 ```
 
-# Remove amazon-ssm-agent and snapd
+## Remove amazon-ssm-agent and snapd
 ```
 snap remove amazon-ssm-agent
 apt remove snapd
@@ -52,13 +51,13 @@ rm -rf /var/lib/snapd
 reboot
 ```
 
-# Install nice to have software
+## Install nice to have software
 ```
 apt install apt-file jq mailutils nmap petit traceroute
 apt-file update
 ```
 
-# Remove and disable what you don't need
+## Remove and disable what you don't need
 ```
 apt remove popularity-contest
 systemctl disable lvm2-monitor.service
