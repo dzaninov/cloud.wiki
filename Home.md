@@ -26,5 +26,3 @@ Wiki to setup a pair of compute instances to be used as personal:
 - Calendar (CalDAV)
 - Contacts (CardDAV)
 - File sharing (WebDAV)
-
-Use the sidebar to navigate pages.
