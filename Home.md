@@ -3,7 +3,7 @@
 Wiki to setup a AWS EC2 Ubuntu cluster to be used as a personal:
 - DNS - bind9 in master/slave configuration
 - SMTP - postfix with opendkim (DKIM, SPF and DMARC)
-- IMAP - dovecot
+- IMAPS - dovecot
 - XMPP - Prosody
 - NextCloud - nginx, php-fpm, postgres (File sharing, CalDAV, CardDAV, WebDAV, ...)
 
