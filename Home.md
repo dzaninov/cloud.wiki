@@ -1,4 +1,4 @@
-## Cloud Wiki
+## Personal Cloud Wiki
 
 Wiki to setup a AWS EC2 Ubuntu cluster to be used as a personal:
 - DNS - bind9 in master/slave configuration
