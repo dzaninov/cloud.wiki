@@ -1,33 +1,11 @@
 ## Cloud Wiki
 
 Wiki to setup a AWS EC2 Ubuntu cluster to be used as a personal:
-- DNS (master/slave)
-- SMTP (with DKIM, SPF and DMARC)
-- IMAP
-- XMPP
-- CalDAV
-- CardDAV
-- WebDAV
-- File sharing
-
-Using:
-- bind9
-- postfix
-- dovecot
-- nginx
-- php-fpm
-- postgres
-- OpenSSL
-- NextCloud
-- Prosody
-- lsyncd
-- rsync
-- sftp
-- ssh
-- fail2ban
-- opendkim
-- knockd
-- ufw
+- DNS - bind9 in master/slave configuration
+- SMTP - postfix with opendkim (DKIM, SPF and DMARC)
+- IMAP - dovecot
+- XMPP - Prosody
+- NextCloud - nginx, php-fpm, postgres (File sharing, CalDAV, CardDAV, WebDAV, ...)
 
 Emails are automatically encrypted using GPG and replicated on arrival to any of the
 two servers.
