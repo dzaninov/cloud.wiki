@@ -18,9 +18,9 @@ Wiki to setup a pair of compute instances to be used as personal:
 - Prosody (XMPP) 
 
 ### Web server (LAMP stack)
-- nginx
-- php-fpm
-- postgres
+- Nginx
+- PHP-FPM
+- PostgreSQL
 
 ### NextCloud
 - Calendar (CalDAV)
