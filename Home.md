@@ -1,3 +1,5 @@
+## Cloud Wiki
+
 Wiki to setup a AWS EC2 Ubuntu cluster to be used as a personal:
 - DNS (master/slave)
 - SMTP (with DKIM, SPF and DMARC)
