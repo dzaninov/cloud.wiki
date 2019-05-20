@@ -3,11 +3,11 @@
 Instructions to setup a pair of low cost compute instances to be used as personal:
 
 ### [DNS servers](./DNS-Servers)
-- [bind9 in master/slave configuration](./DNS-Servers)
+- bind9 in master/slave configuration
 
 ### [Mail servers](./Mail)
-- [postfix (SMTP, SMTPS)(./Mail)
-- [dovecot (IMAPS)](./Mail)
+- postfix (SMTP, SMTPS)
+- dovecot (IMAPS)
 - [opendkim (DKIM)](./Mail-Delivery)
 - [SPF and DMARC](./Mail-Delivery)
 - [sieve (server side filtering)](./Mail-Filtering)
