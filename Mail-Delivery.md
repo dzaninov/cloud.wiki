@@ -1,16 +1,18 @@
+## Improve Mail Delivery
+
 Steps required to make the mail delivery more reliable.
 
 ### Setup reverse DNS record
 
-Request it here:
+For AWS request it here:
 https://aws.amazon.com/forms/ec2-email-limit-rdns-request
 
 Response is automatic and always the same.
-They will not read the comment.
+They will not read the comment so don't bother explaining too much or asking questions.
 
 ### SPF
 
-Already done as part of DNS setup
+Done as part of [DNS setup](./DNS-Servers#on-master-server).
 ```
 # dig any example.com | grep spf
 example.com.      52  IN  TXT "v=spf1 mx ~all"
@@ -18,7 +20,7 @@ example.com.      52  IN  TXT "v=spf1 mx ~all"
 
 ### DMARC
 
-Already done as part of DNS setup
+Done as part of [DNS setup](./DNS-Servers#on-master-server).
 ```
 # dig any _dmarc.example.com | grep DMARC1
 _dmarc.example.com.   60  IN  TXT "v=DMARC1; p=none; ruf=mailto:dmarc@example.com"
@@ -49,7 +51,7 @@ chown opendkim:opendkim *.private
 service opendkim start
 ```
 
-Setup DNS by using content of 20170119.txt
+[Setup DNS](./DNS-Servers#on-master-server) by using content of 20170119.txt
 ```
 # dig any 20170119._domainkey.example.com | grep DKIM1
 20170119._domainkey.example.com. 60 IN TXT    "v=DKIM1; h=sha256; k=rsa; t=y; p=XXXXXXXXXXXXXXXXXXXXXXXXXXXXX+XXXXXXXXXXXXXXXXXXXXXXXXXXXXX+XXXXXXXXXXXXXXXXXXXXXXXXXXXXX+XXXXXXXXXXXXXXXXXXXXXXXXXXXXX/XXXXXXXXXXXXXXXXXXXXXXXXXXXXX/XXXXXXXXXXXXXXXXXXXXXXXXXXXXX"
