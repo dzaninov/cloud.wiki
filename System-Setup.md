@@ -51,7 +51,8 @@ rm -rf /var/lib/snapd
 reboot
 ```
 
-### Install nice to have software
+### Install useful tools
+These are not required but help troubleshooting
 ```
 apt install apt-file jq mailutils nmap petit traceroute
 apt-file update
