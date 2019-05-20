@@ -29,27 +29,34 @@ _dmarc.example.com.   60  IN  TXT "v=DMARC1; p=none; ruf=mailto:dmarc@example.co
 ```
 
 ### DKIM
+
+Install OpenDKIM:
 ```
 apt install opendkim opendkim-tools
 ```
+Configure OpenDKIM:
 ```
 vi /etc/opendkim.conf
-Uncomment and change
----------------------------------------------------
+```
+Uncomment and change:
+```
 Domain                  example.com
 KeyFile                 /etc/dkimkeys/20170119.private
 Selector                20170119
 AlwaysAddARHeader       yes
 ...
 Socket                  inet:8892@localhost
----------------------------------------------------
 ```
 20170119 should be string that is not easy to guess
+
+Generate a private key:
 ```
 cd /etc/dkimkeys
 opendkim-genkey -t -b 1024 -s 20170119 example.com
 chown opendkim:opendkim *.private
-
+```
+Start OpenDKIM:
+```
 service opendkim start
 ```
 
