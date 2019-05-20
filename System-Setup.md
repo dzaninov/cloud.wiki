@@ -1,6 +1,4 @@
 ### Initial configuration
-
-t3.nano with Ubuntu 18.04
 ```
 sudo bash
 ufw allow 22/tcp
