@@ -2,7 +2,7 @@
 
 Wiki to setup a pair of low cost compute instances to be used as personal:
 
-### (DNS servers)(./DNS-Servers)
+### [DNS servers](./DNS-Servers)
 - bind9 in master/slave configuration
 
 ### [Mail servers](./Mail)
