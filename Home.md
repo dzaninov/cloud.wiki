@@ -2,10 +2,10 @@
 
 Wiki to setup a pair of low cost compute instances to be used as personal:
 
-### DNS servers
+### (DNS servers)(./DNS)
 - bind9 in master/slave configuration
 
-### Mail servers
+### [Mail servers](./Mail)
 - postfix (SMTP, SMTPS)
 - dovecot (IMAPS)
 - opendkim (DKIM)
@@ -14,17 +14,17 @@ Wiki to setup a pair of low cost compute instances to be used as personal:
 - instant mail replication
 - GPG mail encryption on arrival
 
-### Chat server
+### [Chat server](./Chat)
 - Prosody (XMPP) 
 - BOSH (XMPP over HTTPS)
 - Converse.js (Web client)
 
-### Web server (LAMP stack)
+### [Web server (LAMP stack)](./LAMP)
 - Nginx (HTTP, HTTPS)
 - PHP-FPM
 - PostgreSQL
 
-### NextCloud
+### [Nextcloud](./Nextcloud)
 - Calendar (CalDAV)
 - Contacts (CardDAV)
 - File sharing (WebDAV)
