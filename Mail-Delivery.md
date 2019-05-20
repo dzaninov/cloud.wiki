@@ -74,7 +74,9 @@ Send email to Gmail and click on "Show original".
 SPF, DKIM and DMARC should say PASS.
 
 This should all pass:
+
 https://mxtoolbox.com/SuperTool.aspx
 
 Reputation check:
+
 https://talosintelligence.com
