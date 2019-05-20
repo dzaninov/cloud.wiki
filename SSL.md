@@ -1,4 +1,4 @@
-### Create and install our own CA authority
+### Create and install your own CA authority
 ```
 openssl req -new -x509 -extensions v3_ca -keyout ssl-cert-example.key -out ssl-cert-example.pem -days 3650
 
