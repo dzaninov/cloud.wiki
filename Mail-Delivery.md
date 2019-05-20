@@ -5,6 +5,7 @@ Steps required to make the mail delivery more reliable.
 ### Setup reverse DNS record
 
 For AWS request it here:
+
 https://aws.amazon.com/forms/ec2-email-limit-rdns-request
 
 Response is automatic and always the same.
