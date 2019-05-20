@@ -12,5 +12,6 @@
   - [Encryption](./Mail-Encryption)
   - [Replication](./Mail-Replication)
 - [Ban](./Ban)
+- [Nextcloud](./Nextcloud)
 - [Webmail](./Webmail)
 - [SFTP](./SFTP)
