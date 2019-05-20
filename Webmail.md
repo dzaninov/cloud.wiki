@@ -1,3 +1,5 @@
+Alternative to using NextClout mail client.
+
 ### Install Roundcube
 - More features than NextCloud mail
 - Possible to decript emails using Mailvelope
