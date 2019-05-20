@@ -1,4 +1,4 @@
-### Download NextCloud
+### Download Nextcloud
 ```
 cd /var/lib
 wget https://download.nextcloud.com/server/releases/latest.zip
