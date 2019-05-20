@@ -3,16 +3,16 @@
 Instructions to setup a pair of low cost compute instances to be used as personal:
 
 ### [DNS servers](./DNS-Servers)
-- bind9 in master/slave configuration
+- [bind9 in master/slave configuration](./DNS-Servers)
 
 ### [Mail servers](./Mail)
-- postfix (SMTP, SMTPS)
-- dovecot (IMAPS)
-- opendkim (DKIM)
-- SPF and DMARC
-- sieve (server side filtering)
-- Instant mail replication
-- GPG mail encryption on arrival
+- [postfix (SMTP, SMTPS)(./Mail)
+- [dovecot (IMAPS)](./Mail)
+- [opendkim (DKIM)](./Mail-Delivery)
+- [SPF and DMARC](./Mail-Delivery)
+- [sieve (server side filtering)](./Mail-Filtering)
+- [Instant mail replication](./Mail-Replication]
+- [GPG mail encryption on arrival](./Mail-Encryption)
 
 ### [Chat server](./Chat)
 - Prosody (XMPP) 
