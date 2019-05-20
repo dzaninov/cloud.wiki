@@ -1,6 +1,6 @@
 ## Personal Cloud Wiki
 
-Wiki to setup a pair of low cost compute instances to be used as personal:
+Instructions to setup a pair of low cost compute instances to be used as personal:
 
 ### [DNS servers](./DNS-Servers)
 - bind9 in master/slave configuration
