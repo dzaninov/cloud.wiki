@@ -1,4 +1,4 @@
-This will make mail delivery much more reliable
+Steps required to make the mail delivery more reliable.
 
 ### Setup reverse DNS record
 
@@ -65,7 +65,7 @@ service postfix restart
 
 ### Check setup
 
-Send email to Google and click on "Show original".
+Send email to Gmail and click on "Show original".
 
 SPF, DKIM and DMARC should say PASS.
 
