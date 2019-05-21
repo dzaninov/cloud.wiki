@@ -1,0 +1,1 @@
+- For any ufw command to open ports same ports will be open in the instance configuration.
