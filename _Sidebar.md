@@ -3,7 +3,6 @@
 - [Assumptions](./Assumptions)
 - [System Setup](./System-Setup)
   - [Port filtering](./Port-filtering)
-  - [SFTP](./SFTP)
 - [DNS Servers](./DNS-Servers)
 - [LAMP Stack](./LAMP-Stack)
   - [SSL](./SSL)
