@@ -1,4 +1,4 @@
-Encrypt all incoming emails.
+Encrypt all incoming emails on arrival.
 
 [Mail filter](./Mail-Filtering) is required for this to work.
 
