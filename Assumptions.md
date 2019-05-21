@@ -1,3 +1,3 @@
-- For any ufw command to open ports open the same ports in the instance configuration.
-- Replace _example.com_ with your domain name.
-- Replace username _penguin_ with your user name.
+- For any **ufw** command to open ports open the same ports in the instance configuration.
+- Replace **example.com** with your domain name.
+- Replace username **penguin** with your user name.
