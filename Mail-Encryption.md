@@ -29,18 +29,12 @@ service dovecot restart
 apt install libmail-gnupg-perl
 ```
 ```
-vi /usr/lib/dovecot/sieve-filter/mcrypt
----------------------------------------------------
-#!/bin/bash
-LOG=$HOME/mcrypt.log
-echo '------------------------------------' >> $LOG
-date >> $LOG
-/srv/mcrypt.pl "$1" 2>> $LOG
----------------------------------------------------
+REMOTE=https://raw.githubusercontent.com/dzaninov/guide4cloud/master
+
+curl $REMOTE/mcrypt > /usr/lib/dovecot/sieve-filter/mcrypt
 chmod a+x /usr/lib/dovecot/sieve-filter/mcrypt
-```
-```
-curl https://raw.githubusercontent.com/dzaninov/guide4cloud/master/mcrypt.pl > /srv/mcrypt.pl
+
+curl $REMOTE/mcrypt.pl > /srv/mcrypt.pl
 chmod a+x /srv/mcrypt.pl
 ```
 ```
