@@ -18,7 +18,7 @@ plugin {
 ...
   sieve_filter_bin_dir = /usr/lib/dovecot/sieve-filter
 ```
-```
+```bash
 mkdir /usr/lib/dovecot/sieve-filter
 service dovecot restart
 ```
@@ -26,11 +26,11 @@ service dovecot restart
 ### Mail encryption script
 
 Install script requirements:
-```
+```bash
 apt install libmail-gnupg-perl
 ```
 Download and install encryption scripts:
-```
+```bash
 REMOTE=https://raw.githubusercontent.com/dzaninov/guide4cloud/master
 
 curl $REMOTE/mcrypt > /usr/lib/dovecot/sieve-filter/mcrypt
@@ -40,7 +40,7 @@ curl $REMOTE/mcrypt.pl > /srv/mcrypt.pl
 chmod a+x /srv/mcrypt.pl
 ```
 Import public key to be used for encryption:
-```
+```bash
 su -s /bin/bash - penguin
 
 gpg --import -
