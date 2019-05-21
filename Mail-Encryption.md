@@ -18,6 +18,7 @@ plugin {
 ...
   sieve_filter_bin_dir = /usr/lib/dovecot/sieve-filter
 ```
+Create external programs location and make changes active:
 ```bash
 mkdir /usr/lib/dovecot/sieve-filter
 service dovecot restart
