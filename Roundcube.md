@@ -2,7 +2,7 @@
 
 **Advantages:**
 - More features than Nextxloud mail
-- Decrypt emails using Mailvelope from the browser
+- Decrypt emails using Mailvelope browser plugin
 
 **Disadvantages:**
 - No security scan available to check the configuration
