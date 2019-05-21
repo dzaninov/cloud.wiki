@@ -1,8 +1,7 @@
-Encrypt all incomming emails
+Encrypt all incoming emails
+[Mail filter](./Mail-Filter) is required for this to work.
 
-### Configure sieve
-
-Implement Mail filter before this
+### Add external program support to Sieve
 ```
 vi /etc/dovecot/conf.d/90-sieve.conf
 ---------------------------------------------------
@@ -25,9 +24,12 @@ service dovecot restart
 ```
 
 ### Mail encryption script
+
+Install script requirements:
 ```
 apt install libmail-gnupg-perl
 ```
+Download and install encryption scripts:
 ```
 REMOTE=https://raw.githubusercontent.com/dzaninov/guide4cloud/master
 
@@ -37,6 +39,7 @@ chmod a+x /usr/lib/dovecot/sieve-filter/mcrypt
 curl $REMOTE/mcrypt.pl > /srv/mcrypt.pl
 chmod a+x /srv/mcrypt.pl
 ```
+Import public key to be used for encryption:
 ```
 su -s /bin/bash - penguin
 
@@ -50,18 +53,10 @@ gpg --edit-key penguin@example.com
 > quit
 ```
 
-### Sieve script
+### Create a Sieve script
 
 Use Thunderbird or Claws Mail to create Sieve script:
 ```
 require "vnd.dovecot.filter";
 filter "mcrypt" "penguin@example.com";
-```
-
-### Configure user logging location
-```
-mkdir /srv/sftp/penguin/Log
-chown penguin:penguin /srv/sftp/penguin/Log
-chmod 700 /srv/sftp/penguin/Log
-ln /home/penguin/mcrypt.log /srv/sftp/penguin/Log
 ```
