@@ -5,8 +5,8 @@
 - Decrypt emails using Mailvelope from the browser
 
 **Disadvantages:**
-- No synced contacts
 - No security scan available to check the configuration
+- No synced contacts
 
 #### Install Roundcube
 ```
