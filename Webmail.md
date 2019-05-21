@@ -1,11 +1,14 @@
-Alternative to using NextClout mail client.
+### Alternative to Nextcloud mail client
 
-### Install Roundcube
-- More features than NextCloud mail
-- Possible to decript emails using Mailvelope
+**Advantages:**
+- More features than Nextxloud mail
+- Decrypt emails using Mailvelope from the browser
+
+**Disadvantages:**
 - No synced contacts
 - No security scan available to check the configuration
-- Installs apache which needs to be removed
+
+#### Install Roundcube
 ```
 apt install roundcube-sqlite3 roundcube
 apt remove apache*
