@@ -20,8 +20,6 @@ plugin {
 ```
 ```
 mkdir /usr/lib/dovecot/sieve-filter
-```
-```
 service dovecot restart
 ```
 
