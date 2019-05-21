@@ -11,7 +11,7 @@ Instructions to setup a pair of low cost compute instances to be used as persona
 - [opendkim (DKIM)](./Mail-Delivery)
 - [SPF and DMARC](./Mail-Delivery)
 - [sieve (server side filtering)](./Mail-Filtering)
-- [Instant mail replication](./Mail-Replication]
+- [Instant mail replication](./Mail-Replication)
 - [GPG mail encryption on arrival](./Mail-Encryption)
 
 ### [Chat server](./Chat)
