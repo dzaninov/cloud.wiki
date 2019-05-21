@@ -23,18 +23,3 @@ $config['smtp_port'] = 465;
 ```
 Access using:
 https://example.com/roundcube
-
-### Custom skin
-
-On local machine:
-```
-scp -i ssh.pem skin/custom/* ubuntu@us.example.com:.
-scp -i ssh.pem skin/custom/* ubuntu@uk.example.com:.
-```
-
-On remote machine
-```
-chmod 644 *.png *.jpg
-chown root:root *.png *.jpg
-mv *.png *.jpg /usr/share/roundcube/skins/larry/images
-```
