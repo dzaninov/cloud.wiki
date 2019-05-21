@@ -2,7 +2,7 @@
 - [Prerequisites](./Prerequisites)
 - [Assumptions](./Assumptions)
 - [System Setup](./System-Setup)
-  - [Port filtering](./Port-filtering)
+- [Port filtering](./Port-filtering)
 - [DNS Servers](./DNS-Servers)
 - [LAMP Stack](./LAMP-Stack)
   - [SSL](./SSL)
