@@ -5,13 +5,13 @@ Encrypt all incoming emails.
 ### Add external program support to Sieve
 ```
 vi /etc/dovecot/conf.d/90-sieve.conf
----------------------------------------------------
+```
+```
 plugin {
 ...
   sieve_extensions = +vnd.dovecot.filter
 ...
   sieve_plugins = sieve_extprograms
----------------------------------------------------
 ```
 ```
 vi /etc/dovecot/conf.d/90-sieve-extprograms.conf
