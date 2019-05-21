@@ -1,6 +1,6 @@
 ### [Table of contents](./Home)
 - [Prerequisites](./Prerequisites)
-- [Assumptions](./Assumptions)
+  - [Assumptions](./Assumptions)
 - [System Setup](./System-Setup)
   - [Port filtering](./Port-filtering)
   - [SFTP](./SFTP)
