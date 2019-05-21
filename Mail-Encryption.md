@@ -15,11 +15,13 @@ plugin {
 ```
 ```
 vi /etc/dovecot/conf.d/90-sieve-extprograms.conf
----------------------------------------------------
+```
+```
 plugin {
 ...
   sieve_filter_bin_dir = /usr/lib/dovecot/sieve-filter
----------------------------------------------------
+```
+```
 mkdir /usr/lib/dovecot/sieve-filter
 ```
 ```
