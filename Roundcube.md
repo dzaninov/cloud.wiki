@@ -1,10 +1,10 @@
 ### Alternative to Nextcloud Webmail client
 
-**Advantages:**
+Advantages:
 - More features than Nextxloud mail
 - Decrypt emails using Mailvelope browser plugin
 
-**Disadvantages:**
+Disadvantages:
 - No security scan available to check the configuration
 - No synced contacts
 
