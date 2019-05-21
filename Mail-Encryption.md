@@ -1,6 +1,6 @@
 Encrypt all incoming emails.
 
-[Mail filter](./Mail-Filter) is required for this to work.
+[Mail filter](./Mail-Filtering) is required for this to work.
 
 ### Add external program support to Sieve
 ```
