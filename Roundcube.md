@@ -1,4 +1,4 @@
-### Alternative to Nextcloud mail client
+### Alternative to Nextcloud Webmail client
 
 **Advantages:**
 - More features than Nextxloud mail
