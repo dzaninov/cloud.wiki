@@ -21,6 +21,8 @@ plugin {
   sieve_filter_bin_dir = /usr/lib/dovecot/sieve-filter
 ---------------------------------------------------
 mkdir /usr/lib/dovecot/sieve-filter
+```
+```
 service dovecot restart
 ```
 
