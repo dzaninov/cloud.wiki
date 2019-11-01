@@ -75,9 +75,9 @@ Setup renewal deploy hook:
 ```
 cat <<EOT > /etc/letsencrypt/renewal-hooks/deploy/permissions
 chmod -R g+rx /etc/letsencrypt/live
-chgrp -R ssl-cert /etc/letsencrypt/live
-
 chmod -R g+rx /etc/letsencrypt/archive
+
+chgrp -R ssl-cert /etc/letsencrypt/live
 chgrp -R ssl-cert /etc/letsencrypt/archive
 EOT
 chmod a+x /etc/letsencrypt/renewal-hooks/deploy/permissions
@@ -86,10 +86,10 @@ chmod a+x /etc/letsencrypt/renewal-hooks/deploy/permissions
 Setup post renewal hook:
 ```
 cat <<EOT > /etc/letsencrypt/renewal-hooks/post/reload
-service prosody reload
-service dovecot reload
 service postfix reload
+service dovecot reload
 service nginx reload
+service prosody reload
 EOT
 chmod a+x /etc/letsencrypt/renewal-hooks/post/reload
 ```
