@@ -71,6 +71,25 @@ ln -s /etc/letsencrypt/live/example.com/privkey.pem /etc/ssl/private/ssl-cert-ex
 ln -s /etc/letsencrypt/live/example.com/fullchain.pem /etc/ssl/certs/ssl-cert-example-com.pem
 ```
 
+Create /etc/letsencrypt/renewal-hooks/deploy/permissions
+```
+chmod -R g+rx /etc/letsencrypt/live
+chgrp -R ssl-cert /etc/letsencrypt/live
+
+chmod -R g+rx /etc/letsencrypt/archive
+chgrp -R ssl-cert /etc/letsencrypt/archive
+```
+chmod a+x /etc/letsencrypt/renewal-hooks/deploy/permissions
+
+Create /etc/letsencrypt/renewal-hooks/post/reload
+```
+service prosody reload
+service dovecot reload
+service postfix reload
+service nginx reload
+```
+chmod a+x /etc/letsencrypt/renewal-hooks/post/reload
+
 ### Buy the SSL certificate
 
 Second option is to buy a dummy $1 domain on NameCheap and get SSL for $2
